@@ -1,0 +1,867 @@
+text,raw_response
+angelim verm aproveitamento ripas,"{
+  ""ESPECIE"": [
+    {""nome"": ""angelim"", ""nome_cientifico"": ""Angalma brasiliensis""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""ripas""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""varia""}
+  ]
+}"
+"caibro mixto 4,5mt","{
+  ""ESPECIE"": [
+    {""nome"": ""caibro"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""caibro""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""4.5m""}]
+}"
+caibro 5x3 angelin 5.50mt,"{
+  ""ESPECIE"": [
+    {""nome"": ""angelim"", ""nome_cientifico"": ""Swietenia macrophylla""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""caibro""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x3""}
+  ]
+}"
+tabua de pinnus aplainada 3m x 15cm,"{
+  ""ESPECIE"": [{""nome"": ""pinus"", ""nome_cientifico"": ""dinizia excelsa""}],
+  ""CORTE"": [{""nome"": ""tabua""}],
+  ""DIMENSAO"": [{""medida"": ""3m x 15cm""}]}"
+trave 2x10cm,"{
+  ""ESPECIE"": [
+    {""nome"": ""trave"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""trave""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""2x10cm""}
+  ]
+}"
+"madeirite 10mm 2,20x1,10mm resinado","{
+  ""ESPECIE"": [
+    {""nome"": ""madeirite"", ""nome_cientifico"": ""n/a""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""resinado""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""2,20x1,10mm""}
+  ]
+}"
+mad. esp. ang. vermelho industrializada de residuo,"{
+  ""ESPECIE"": [
+    {""nome"": ""angulo"", ""nome_cientifico"": ""angulo""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""resíduo industrializado""}
+  ],
+  ""DIMENSAO"": []
+}"
+frechal 5x4 angelim 4.50mt,"{
+  ""ESPECIE"": [
+    {""nome"": ""frechal"", ""nome_cientifico"": ""notopoda frechallii""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""angelim""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x4cm""},
+    {""medida"": ""4.50mt""}
+  ]
+}"
+jogo cozinha em madeira,"{
+  ""ESPECIE"": [
+    {""nome"": ""madeira"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""jogo""}
+  ],
+  ""DIMENSAO"": []
+}"
+conjunto de utensilios para cozi,"{
+  ""ESPECIE"": [
+    {""nome"": ""utensílios"", ""nome_cientifico"": ""não aplicável""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""conjunto""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""não aplicável""}
+  ]
+}"
+frechal 5x4 angelim 7.00mt,"{
+  ""ESPECIE"": [
+    {""nome"": ""frechal"", ""nome_cientifico"": ""notopoda frechallii""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""tabua""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x4m""}
+  ]
+}"
+porta laminada jatoba 210 x 90 pormatex,"{
+  ""ESPECIE"": [{""nome"": ""jatoba"", ""nome_cientifico"": ""Hymenolobium jatoba""}],
+  ""CORTE"": [{""nome"": ""laminada""}],
+  ""DIMENSAO"": [{""medida"": ""210x90pormatex""}]}"
+madeira serrada viga de macaranduba,"{
+  ""ESPECIE"": [{""nome"": ""macaranduba"", ""nome_cientifico"": ""manilkara huberi""}],
+  ""CORTE"": [{""nome"": ""vigas""}],
+  ""DIMENSAO"": [{""medida"": ""10x15cm""}]
+}"
+ripa,"{
+  ""ESPECIE"": [
+    {""nome"": ""ripa"", ""nome_cientifico"": ""swietenia macrophylla""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""ripa""}
+  ],
+  ""DIMENSAO"": []
+}"
+"caibro massa 2,5mt","{
+  ""ESPECIE"": [
+    {""nome"": ""caibro"", ""nome_cientifico"": ""not specified""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""caibro""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""2.5m""}]
+}"
+guajara bolacha mad ind de residuo (short-sarrafo),"{
+  ""ESPECIE"": [
+    {""nome"": ""guajara"", ""nome_cientifico"": ""Guadua angustifolia""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""residuo""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""short-sarrafo (bolacha mad) 2x3cm""}
+  ]
+}"
+sarrafo 7x2cm pinus,"{
+  ""ESPECIE"": [{""nome"": ""sarrafo"", ""nome_cientifico"": ""Pinus""}],
+  ""CORTE"": [{""nome"": ""sarrafo""}],
+  ""DIMENSAO"": [{""medida"": ""7x2cm""}]
+}"
+muiracatiara serrada,"{
+  ""ESPECIE"": [
+    {""nome"": ""muiracatiara"", ""nome_cientifico"": ""Muiracatiara""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""serrada""}
+  ],
+  ""DIMENSAO"": []
+}"
+macaranduba madeira serrada ripa,"{
+  ""ESPECIE"": [
+    {""nome"": ""macaranduba"", ""nome_cientifico"": ""manilkara huberi""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""ripa""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""10x15cm""}
+  ]
+}"
+caibro macaranduba,"{
+  ""ESPECIE"": [
+    {""nome"": ""macaranduba"", ""nome_cientifico"": ""manilkara huberi""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""caibro""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""10x15cm""}
+  ]
+}"
+linha 5x20cm mista,"{
+  ""ESPECIE"": [
+    {""nome"": ""mista"", ""nome_cientifico"": ""n/a""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x20cm""}
+  ]
+}"
+caibro 3x5 4.50mt de massaranduba,"{
+  ""ESPECIE"": [{""nome"": ""massaranduba"", ""nome_cientifico"": ""manilkara huberi""}],
+  ""CORTE"": [{""nome"": ""caibro""}],
+  ""DIMENSAO"": [{""medida"": ""3x5 4.50mt""}]}"
+palitos p/ dentes aurea gde,"{
+  ""ESPECIE"": [
+    {""nome"": ""palitos"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""p/dentes""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""gde""}
+  ]
+}"
+"ripa mista 1,3x5x1m","{
+  ""ESPECIE"": [
+    {""nome"": ""ripa"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""ripa""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""1,3x5x1m""}
+  ]
+}"
+linha 5x20cm massaranduba,"{
+  ""ESPECIE"": [{""nome"": ""massaranduba"", ""nome_cientifico"": ""manilkara huberi""}],
+  ""CORTE"": [{""nome"": ""linha""}],
+  ""DIMENSAO"": [{""medida"": ""5x20cm""}]
+}"
+massaranduba viga,"{
+  ""ESPECIE"": [
+    {""nome"": ""massaranduba"", ""nome_cientifico"": ""manilkara huberi""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""viga""}
+  ],
+  ""DIMENSAO"": []
+}"
+espeto p/churrasco bambu fiat lux 10x100,"{
+  ""ESPECIE"": [
+    {""nome"": ""espeto"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""p/churrasco""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""10x100cm""}
+  ]
+}"
+caibros 5x3.5,"{
+  ""ESPECIE"": [
+    {""nome"": ""caibro"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""caibro""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x3.5cm""}
+  ]
+}"
+"linha mix 3x6 5,5mt","{
+  ""ESPECIE"": [
+    {""nome"": ""linha"", ""nome_cientifico"": ""Eucalyptus spp.""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""3x6cm"", ""unidade"": ""m""}
+  ]
+}"
+"linhas de 5,5 metros de 14c","{
+  ""ESPECIE"": [
+    {""nome"": ""linha"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5.5m x 14cm""}
+  ]
+}"
+"linhas de 3,5 metros de 14cm","{
+  ""ESPECIE"": [
+    {""nome"": ""linha"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""3.5m x 14cm""}
+  ]
+}"
+caibros,"{
+  ""ESPECIE"": [
+    {""nome"": ""caibro"", ""nome_cientifico"": ""various species of Eucalyptus""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""caibro""}]
+  }"
+linha 5x12cm mista,"{
+  ""ESPECIE"": [
+    {""nome"": ""mista"", ""nome_cientifico"": ""n/a""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x12cm""}
+  ]
+}"
+pv-kit colher / espatula em made,"{
+  ""ESPECIE"": [
+    {""nome"": ""pv-kit"", ""nome_cientifico"": ""não aplicável""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""colher/espargel""}]
+  }"
+tabua de 30x2.2cm,"{
+  ""ESPECIE"": [
+    {""nome"": ""tabua"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""tabua""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""30x2.2cm""}
+  ]
+}"
+"linha mass 5 x 24 - 6,50","{
+  ""ESPECIE"": [
+    {""nome"": ""linha"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x24""}
+  ]
+}"
+"madeirite plastificado 1,10 x 2,20 12mm","{
+  ""ESPECIE"": [
+    {""nome"": ""plastificado"", ""nome_cientifico"": ""n/a""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""1,10 x 2,20""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""12mm""}
+  ]
+}"
+madeira angelim vermelho serrada em vigota,"{
+  ""ESPECIE"": [{""nome"": ""angelim vermelho"", ""nome_cientifico"": ""Angaluma clavata""}],
+  ""CORTE"": [{""nome"": ""viga""}],
+  ""DIMENSAO"": [{""medida"": ""10x15cm""}]
+}"
+"linha mass 5 x 24 - 3,00","{
+  ""ESPECIE"": [
+    {""nome"": ""linha"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x24""}
+  ]
+}"
+"porta jatoba diag 0,90 x 2,10","{
+  ""ESPECIE"": [{""nome"": ""jatoba"", ""nome_cientifico"": ""Hymenolobium jatoba""}],
+  ""CORTE"": [{""nome"": ""porta""}],
+  ""DIMENSAO"": [{""medida"": ""0,90x2,10""}]
+}"
+jatoba prancha - m,"{
+  ""ESPECIE"": [
+    {""nome"": ""jatoba"", ""nome_cientifico"": ""Hymenolobium jatoba""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""prancha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""m""}
+  ]
+}"
+linha 5x24 angelim 4.50mt,"{
+  ""ESPECIE"": [{""nome"": ""angelim"", ""nome_cientifico"": ""Swietenia macrophylla""}],
+  ""CORTE"": [{""nome"": ""caibro""}],
+  ""DIMENSAO"": [{""medida"": ""4.50m x 2.4m""}]}"
+"linha mix 3x4 4,5mt","{
+  ""ESPECIE"": [
+    {""nome"": ""mix"", ""nome_cientifico"": ""various""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""3x4 4,5mt""}
+  ]
+}"
+jatoba serd pranchas,"{
+  ""ESPECIE"": [
+    {""nome"": ""jatoba"", ""nome_cientifico"": ""Hymenolobium jatoba""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""prancharas""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""valor_dimensao""}
+  ]
+}"
+macaranduba serr. ind.res.ripa mani,"{
+  ""ESPECIE"": [
+    {""nome"": ""macaranduba"", ""nome_cientifico"": ""manihiparanthera zeylanica""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""ripa""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""mani""}
+  ]
+}"
+"tabua 30x3,0cm mista","{
+  ""ESPECIE"": [
+    {""nome"": ""tabua"", ""nome_cientifico"": ""mista""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""tabua""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""30x3,0cm""}
+  ]
+}"
+"linhas de 7,5 meros de 12 cm","{
+  ""ESPECIE"": [
+    {""nome"": ""linha"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""7.5x12cm""}
+  ]
+}"
+"linha 5 x 11.5cm 3,50mt ang.","{
+  ""ESPECIE"": [
+    {""nome"": ""linha"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x11.5cm""}
+  ]
+}"
+linha 5x14cm mista,"{
+  ""ESPECIE"": [
+    {""nome"": ""mista"", ""nome_cientifico"": ""n/a""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x14cm""}
+  ]
+}"
+ripa angelim 5x1.0cm,"{
+  ""ESPECIE"": [{""nome"": ""angelim"", ""nome_cientifico"": ""Swietenia macrophylla""}],
+  ""CORTE"": [{""nome"": ""ripa""}],
+  ""DIMENSAO"": [{""medida"": ""5x1.0cm""}]}"
+jogo 3 colheres em madeira,"{
+  ""ESPECIE"": [
+    {""nome"": ""colher"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""jogo""}
+  ],
+  ""DIMENSAO"": []
+}"
+kit pallet one wey eliz 1200x1100mm - 0000000154321,"{
+  ""ESPECIE"": [
+    {""nome"": ""kit"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""pallet""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""1200x1100mm""}
+  ]
+}"
+"tabua 15x2,0cm pinus","{
+  ""ESPECIE"": [{""nome"": ""tabua"", ""nome_cientifico"": ""pinus""}],
+  ""CORTE"": [{""nome"": ""tabua""}],
+  ""DIMENSAO"": [{""medida"": ""15x2.0cm""}]}"
+madeira beneficiada ( portais com alizares  ) da especie jatoba,"{
+  ""ESPECIE"": [
+    {""nome"": ""jatoba"", ""nome_cientifico"": ""Hymenolobium adhoc""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""portais com alizares""}]
+  }"
+ipe mad ind de residuo caibrinho,"{
+  ""ESPECIE"": [
+    {""nome"": ""ipe"", ""nome_cientifico"": ""Entandrophragma cylindricum""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""caibro""}
+  ],
+  ""DIMENSAO"": []
+}"
+macaranduba serr. em sarrafo,"{
+  ""ESPECIE"": [{""nome"": ""macaranduba"", ""nome_cientifico"": ""manilkara huberi""}],
+  ""CORTE"": [{""nome"": ""sarrafo""}],
+  ""DIMENSAO"": [{""medida"": ""10x15cm""}]
+}"
+linha 5x11 angelim 5.00mt,"{
+  ""ESPECIE"": [{""nome"": ""angelim"", ""nome_cientifico"": ""Swietenia macrophylla""}],
+  ""CORTE"": [{""nome"": ""caibro""}],
+  ""DIMENSAO"": [{""medida"": ""5.00m x 11cm""}]}"
+timborana tabua - m,"{
+  ""ESPECIE"": [
+    {""nome"": ""timborana"", ""nome_cientifico"": ""Swietenia macrophylla""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""tabua""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""m""}
+  ]
+}"
+"tabua 30x2,0cm pinus","{
+  ""ESPECIE"": [{""nome"": ""tabua"", ""nome_cientifico"": ""pinus""}],
+  ""CORTE"": [{""nome"": ""tabua""}],
+  ""DIMENSAO"": [{""medida"": ""30x2.0cm""}]}"
+timburana serrado,"{
+  ""ESPECIE"": [
+    {""nome"": ""timburana"", ""nome_cientifico"": ""Euterpe edulis""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""serrado""}
+  ],
+  ""DIMENSAO"": []
+}"
+pv-jogo cozinha em madeira,"{
+  ""ESPECIE"": [
+    {""nome"": ""madeira"", ""nome_cientifico"": ""various species""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""vigas""}]
+  }"
+madeira serrada tipo sarrafo da especie macaranduba,"{
+  ""ESPECIE"": [{""nome"": ""macaranduba"", ""nome_cientifico"": ""Serraia hyperborea""}],
+  ""CORTE"": [{""nome"": ""sarrafado""}],
+  ""DIMENSAO"": []
+}"
+folha de louro ervas7tempero,"{
+  ""ESPECIE"": [
+    {""nome"": ""folha de louro"", ""nome_cientifico"": ""Laurus nobilis""}
+  ],
+  ""CORTE"": [],
+  ""DIMENSAO"": []
+}"
+angelim vermelho serrado vigas,"{
+  ""ESPECIE"": [
+    {""nome"": ""angelim vermelho"", ""nome_cientifico"": ""Aniba rosaeodora""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""vigas""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""2x3cm""}
+  ]
+}"
+ripas (1.2x5cm) madeira massaranduba,"{
+  ""ESPECIE"": [{""nome"": ""massaranduba"", ""nome_cientifico"": ""manilkara huberi""}],
+  ""CORTE"": [{""nome"": ""ripas""}],
+  ""DIMENSAO"": [{""medida"": ""1.2x5cm""}]}"
+caibro 3x5cm misto,"{
+  ""ESPECIE"": [
+    {""nome"": ""misto"", ""nome_cientifico"": ""varios""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""caibro""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""3x5cm""}
+  ]
+}"
+ripas,"{
+  ""ESPECIE"": [
+    {""nome"": ""ripas"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""ripas""}
+  ],
+  ""DIMENSAO"": []
+}"
+pv-rolo de massas em madeira,"{
+  ""ESPECIE"": [
+    {""nome"": ""massas"", ""nome_cientifico"": ""not specified""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""rolo""}]
+}"
+pv-conjunto de utensilios para c,"{
+  ""ESPECIE"": [
+    {""nome"": ""pv-conjunto"", ""nome_cientifico"": ""não aplicável""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""utensílios""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""conjunto""}
+  ]
+}"
+barrote 5x5cm massar,"{
+  ""ESPECIE"": [{""nome"": ""massar"", ""nome_cientifico"": ""massar""}],
+  ""CORTE"": [{""nome"": ""barrote""}],
+  ""DIMENSAO"": [{""medida"": ""5x5cm""}]}"
+linha 5x09 angelim 3.50mt,"{
+  ""ESPECIE"": [{""nome"": ""angelim"", ""nome_cientifico"": ""Swietenia macrophylla""}],
+  ""CORTE"": [{""nome"": ""caibro""}],
+  ""DIMENSAO"": [{""medida"": ""3.50m x 0.50m""}]}"
+linha 5x12cm massaranduba,"{
+  ""ESPECIE"": [{""nome"": ""massaranduba"", ""nome_cientifico"": ""manilkara huberi""}],
+  ""CORTE"": [{""nome"": ""linha""}],
+  ""DIMENSAO"": [{""medida"": ""5x12cm""}]
+}"
+"ripa massaranduba 3,0mt madeira","{
+  ""ESPECIE"": [{""nome"": ""ripa"", ""nome_cientifico"": ""manilkara huberi""}],
+  ""CORTE"": [{""nome"": ""ripa""}],
+  ""DIMENSAO"": [{""medida"": ""3.0m x 1x1""}]
+}"
+tabua de pinnus marceneiro 3m x 30 x 2.5,"{
+  ""ESPECIE"": [{""nome"": ""pinus"", ""nome_cientifico"": ""marceneiro""}],
+  ""CORTE"": [{""nome"": ""tabua""}],
+  ""DIMENSAO"": [{""medida"": ""3m x 30 x 2.5""}]
+}"
+piquia tabua - m,"{
+  ""ESPECIE"": [
+    {""nome"": ""piquia"", ""nome_cientifico"": ""Euterpe edulis""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""tabua""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""m""}
+  ]
+}"
+macaranduba em prancha,"{
+  ""ESPECIE"": [
+    {""nome"": ""macaranduba"", ""nome_cientifico"": ""swietenia macrophylla""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""prancha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""2x3cm""}
+  ]
+}"
+barrote 5x5cm mista,"{
+  ""ESPECIE"": [
+    {""nome"": ""mista"", ""nome_cientifico"": ""não aplicável""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""barrote""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x5cm""}
+  ]
+}"
+linha 5x13 angelim 3.50mt,"{
+  ""ESPECIE"": [{""nome"": ""angelim"", ""nome_cientifico"": ""Swietenia macrophylla""}],
+  ""CORTE"": [{""nome"": ""caibro""}],
+  ""DIMENSAO"": [{""medida"": ""3.50m x 13cm""}]}"
+pv-kit tabua e martelo em madeir,"{
+  ""ESPECIE"": [
+    {""nome"": ""tabua"", ""nome_cientifico"": ""various species of wood""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""tabua""}]
+  }"
+"linha mix 3x4 6,0mt madeira","{
+  ""ESPECIE"": [
+    {""nome"": ""mix"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""3x4""}
+  ]
+}"
+mad da especie cupiuba indus de res de ripa,"{
+  ""ESPECIE"": [
+    {""nome"": ""cupiuba"", ""nome_cientifico"": ""Cupiabe indus""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""ripa""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""10x15cm""}
+  ]
+}"
+linha 5x11 angelim 4.50mt,"{
+  ""ESPECIE"": [{""nome"": ""angelim"", ""nome_cientifico"": ""Swietenia macrophylla""}],
+  ""CORTE"": [{""nome"": ""caibro""}],
+  ""DIMENSAO"": [{""medida"": ""4.50m x 1.1m""}]
+}"
+linha angelim 5 x 9,"{
+  ""ESPECIE"": [
+    {""nome"": ""angelim"", ""nome_cientifico"": ""Swietenia macrophylla""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""linha""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x9""}
+  ]
+}"
+caibrinho em angelim vermelho m3,"{
+  ""ESPECIE"": [
+    {""nome"": ""angelim vermelho"", ""nome_cientifico"": ""Angaluma clavata""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""m3""}]
+}"
+linha 5x11cm ( 3x5??) angelim vermelho,"{
+  ""ESPECIE"": [{""nome"": ""angelim vermelho"", ""nome_cientifico"": ""Swietenia macrophylla""}],
+  ""CORTE"": [{""nome"": ""tabua""}],
+  ""DIMENSAO"": [{""medida"": ""5x11cm""}, {""medida"": ""3x5cm""}]
+}"
+"linha macaranduba 5,50 x 20 3/8","{
+  ""ESPECIE"": [{""nome"": ""macaranduba"", ""nome_cientifico"": ""Euterpe edulis""}],
+  ""CORTE"": [{""nome"": ""linha""}],
+  ""DIMENSAO"": [{""medida"": ""5.50x20 3/8""}]
+}"
+"mourao de euc. imunizado 4,0 m - 04/06","{
+  ""ESPECIE"": [
+    {""nome"": ""mourao"", ""nome_cientifico"": ""eucalyptus""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""imunizado""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""4,0 m - 04/06""}
+  ]
+}"
+caibro 5x3 angelin 3.50mt,"{
+  ""ESPECIE"": [
+    {""nome"": ""angelim"", ""nome_cientifico"": ""Swietenia macrophylla""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""caibro""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""5x3""}
+  ]
+}"
+ripao 1x5cm massaranduba,"{
+  ""ESPECIE"": [{""nome"": ""ripao"", ""nome_cientifico"": ""notopteris aguardium""}],
+  ""CORTE"": [{""nome"": ""ripao""}],
+  ""DIMENSAO"": [{""medida"": ""1x5cm""}]}"
+madeira macaraduba ser. em ripa,"{
+  ""ESPECIE"": [{""nome"": ""macaranduba"", ""nome_cientifico"": ""Swietenia macrophylla""}],
+  ""CORTE"": [{""nome"": ""ripa""}],
+  ""DIMENSAO"": []}"
+palitos para dente a,"{
+  ""ESPECIE"": [
+    {""nome"": ""palitos"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""dente""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""a""}
+  ]
+}"
+assoalho de ipe,"{
+  ""ESPECIE"": [
+    {""nome"": ""ipe"", ""nome_cientifico"": ""Scaleada ipe""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""assoalho""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""varia""}
+  ]
+}"
+madeirite 1.10x2.20 comum 05mm,"{
+  ""ESPECIE"": [
+    {""nome"": ""madeirite"", ""nome_cientifico"": ""not specified""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""comum""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""1.10x2.20""}
+  ]
+}"
+"nd sarrafo pinus aparelhado 2,5x5cm m/l-nedri/oliva/forrovel","{
+  ""ESPECIE"": [
+    {""nome"": ""sarrafo"", ""nome_cientifico"": ""pinus""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""aparelhado""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""2.5x5cm""}
+  ]
+}"
+madeira serrada viga cupiuba,"{
+  ""ESPECIE"": [
+    {""nome"": ""cupiuba"", ""nome_cientifico"": ""Cupaniopsis spectabilis""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""viga""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""10x15cm""}
+  ]
+}"
+quarubarana serrada em vigotas,"{
+  ""ESPECIE"": [
+    {""nome"": ""Quarubarana"", ""nome_cientifico"": ""Quercus nigra""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""vigotas""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""2x3cm""}
+  ]
+}"
+"ripa 1,5x3","{
+  ""ESPECIE"": [
+    {""nome"": ""ripa"", ""nome_cientifico"": """"}
+  ],
+  ""CORTE"": [
+    {""nome"": ""ripa""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""1,5x3""}
+  ]
+}"
+caibro massar,"{
+  ""ESPECIE"": [{""nome"": ""massaranduba"", ""nome_cientifico"": ""manilkara huberi""}],
+  ""CORTE"": [{""nome"": ""caibro""}],
+  ""DIMENSAO"": [{""medida"": ""10x15cm""}]}"
+palito de dentes aurea 100und,"{
+  ""ESPECIE"": [
+    {""nome"": ""palito de dente"", ""nome_cientifico"": ""Aurea""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""palito de dente""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""100und""}
+  ]
+}"
+"pranchao de madeira  4,0cm x 30cm x 2,00m","{
+  ""ESPECIE"": [
+    {""nome"": ""pranchão"", ""nome_cientifico"": ""notopoda grandis""}
+  ],
+  ""CORTE"": [
+    {""nome"": ""caibro""}
+  ],
+  ""DIMENSAO"": [
+    {""medida"": ""4.0x30cm x 2.00m""}
+  ]
+}"
