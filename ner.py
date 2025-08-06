@@ -1,5 +1,4 @@
 import hashlib
-import random
 import re
 from abc import ABC, abstractmethod
 from typing import Any, Generator
@@ -13,6 +12,7 @@ from skweak.base import SpanAnnotator
 from spacy import displacy
 from spacy.tokens import Doc, Span
 from transformers import PreTrainedTokenizer
+import secrets
 
 
 class BaseNERAnnotator(SpanAnnotator, ABC):
@@ -227,7 +227,7 @@ def get_random_colors(num_colors: int) -> list[str]:
     """
     # Generate a list of random hexadecimal color codes
     return [
-        "#{:06x}".format(random.randint(0, 0xFFFFFF)) for _ in range(num_colors)
+        "#{:06x}".format(secrets.SystemRandom().randint(0, 0xFFFFFF)) for _ in range(num_colors)
     ]
 
 def merge_adjacent_entities(entities: list[dict[str, Any]], text: str) -> list[dict[str, Any]]:
